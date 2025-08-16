@@ -1,0 +1,27 @@
+# Byte-compiled Python files
+*.py[cod]
+
+# Log files
+*.log
+
+# Virtual environment files
+.venv/
+env/
+venv/
+.env
+.envrc
+# IDE files
+.vscode/
+.pycharm/
+.idea/
+
+# Package files
+*.egg-info/
+dist/
+build/
+
+# Miscellaneous
+*.DS_Store
+*.tmp
+*.bak
+*.swp

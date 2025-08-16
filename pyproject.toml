@@ -1,0 +1,28 @@
+[tool.poetry]
+name = "datainterpreter"
+version = "1.0.0"
+description = "Crafting queries across any data source"
+authors = ["Amit Kumar <mailamiton@gmail.com>"]
+license = "MIT"
+readme = "README.md"
+homepage = "https://github.com/mailamiton/nl2-sql-app"
+repository = "https://github.com/mailamiton/nl2-sql-app"
+keywords = ["python", "poetry", "data-craft", "sql", "nlp"]
+
+packages = [
+  { include = "datainterpreter" }
+]
+
+[tool.poetry.dependencies]
+python = "3.12.3"
+pytest = "^6.2"
+python-dotenv = "^1.1.1"
+google-adk = "^1.7.0"
+pydantic = "^2.11.7"
+numpy = "^2.3.1" 
+pandas = "^2.3.1"
+psycopg2-binary = "^2.9"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
